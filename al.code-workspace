@@ -4,6 +4,9 @@
       "path": "Fluent JSON Builder"
     },
     {
+      "path": "Fluent JSON Builder.Test"
+    },
+    {
       "path": ".AL-Go"
     }
   ],
