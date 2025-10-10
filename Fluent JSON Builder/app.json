@@ -1,31 +1,32 @@
 {
-  "id": "7cab5aea-eae6-4e0e-8aa6-81976e2240af",
-  "name": "Fluent JSON Builder",
-  "publisher": "Brad Fullwood",
-  "version": "1.0.0.0",
-  "brief": "",
-  "description": "",
-  "privacyStatement": "",
-  "EULA": "",
-  "help": "",
-  "url": "",
-  "logo": "",
-  "dependencies": [],
-  "screenshots": [],
-  "platform": "1.0.0.0",
-  "application": "22.0.0.0",
-  "idRanges": [
-    {
-      "from": 88010,
-      "to": 88019
-    }
-  ],
-  "features": [
-    "NoImplicitWith"
-  ],
-  "resourceExposurePolicy": {
-    "allowDebugging": true,
-    "allowDownloadingSource": false,
-    "includeSourceInSymbolFile": false
-  }
+    "id": "2ba7d01b-9774-402a-9c65-30bab2b16059",
+    "name": "Fluent JSON Builder",
+    "publisher": "Brad Fullwood",
+    "version": "1.0.0.0",
+    "brief": "Create JSON objects fluently in AL.",
+    "description": "Fluent JSON Builder is a simple AL library that enables easy, chainable creation of JSON objects and arrays in AL. It provides a developer-friendly, fluent interface for building up JSON structures programmatically, making it easier to compose complex payloads for APIs and integrations.",
+    "privacyStatement": "This extension does not collect or transmit any personal data.",
+    "EULA": "https://choosealicense.com/licenses/unlicense/",
+    "help": "For usage instructions and examples, see documentation on the project GitHub repository.",
+    "url": "https://github.com/Brad-Fullwood/AL-Fluent-JSON-Builder",
+    "logo": "./resources/TechnicallyBusinesscentral.png",
+    "dependencies": [],
+    "screenshots": [],
+    "platform": "1.0.0.0",
+    "application": "26.0.0.0",
+    "idRanges": [
+        {
+            "from": 88000,
+            "to": 88009
+        }
+    ],
+    "resourceExposurePolicy": {
+        "allowDebugging": true,
+        "allowDownloadingSource": true,
+        "includeSourceInSymbolFile": true
+    },
+    "runtime": "15.0",
+    "features": [
+        "NoImplicitWith"
+    ]
 }
