@@ -116,7 +116,6 @@ codeunit 88002 "JSON Builder Helper"
     /// </summary>
     /// <param name="JsonToken">Output JSON token if successful.</param>
     /// <param name="Value">The text value to cast.</param>
-    /// <returns>True if the cast was successful, false otherwise.</returns>
     [TryFunction]
     procedure TryCastToObject(var JsonToken: JsonToken; Value: Text)
     var
@@ -131,7 +130,6 @@ codeunit 88002 "JSON Builder Helper"
     /// </summary>
     /// <param name="JsonToken">Output JSON token if successful.</param>
     /// <param name="Value">The text value to cast.</param>
-    /// <returns>True if the cast was successful, false otherwise.</returns>
     [TryFunction]
     procedure TryCastToArray(var JsonToken: JsonToken; Value: Text)
     var
