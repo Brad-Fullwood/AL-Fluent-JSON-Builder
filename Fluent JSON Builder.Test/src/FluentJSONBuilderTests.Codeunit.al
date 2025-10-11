@@ -75,7 +75,6 @@ codeunit 88011 "Fluent JSON Builder Tests"
     var
         JsonResult: JsonObject;
         ValueToken: JsonToken;
-        RootToken: JsonToken;
     begin
         // [Scenario] Add integer properties at root
         // [Given] Initialized builder

@@ -5,9 +5,9 @@
     "version": "1.0.0.0",
     "brief": "Test suite for Fluent JSON Builder library.",
     "description": "Comprehensive test suite for the Fluent JSON Builder extension. Includes unit tests and integration tests to ensure the fluent interface works correctly for building JSON objects and arrays in AL.",
-    "privacyStatement": "This extension does not collect or transmit any personal data.",
+    "privacyStatement": "",
     "EULA": "https://choosealicense.com/licenses/unlicense/",
-    "help": "For usage instructions and examples, see documentation on the project GitHub repository.",
+    "help": "https://github.com/Brad-Fullwood/AL-Fluent-JSON-Builder/blob/main/README.md",
     "url": "https://github.com/Brad-Fullwood/AL-Fluent-JSON-Builder",
     "logo": "./resources/TechnicallyBusinesscentral - dark.png",
     "dependencies": [
