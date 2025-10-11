@@ -1,0 +1,51 @@
+{
+    "id": "3684f8d3-39eb-4dcf-a67a-2915162d6c66",
+    "name": "Fluent JSON Builder - Tests",
+    "publisher": "Brad Fullwood",
+    "version": "1.0.0.0",
+    "brief": "Test suite for Fluent JSON Builder library.",
+    "description": "Comprehensive test suite for the Fluent JSON Builder extension. Includes unit tests and integration tests to ensure the fluent interface works correctly for building JSON objects and arrays in AL.",
+    "privacyStatement": "This extension does not collect or transmit any personal data.",
+    "EULA": "https://choosealicense.com/licenses/unlicense/",
+    "help": "For usage instructions and examples, see documentation on the project GitHub repository.",
+    "url": "https://github.com/Brad-Fullwood/AL-Fluent-JSON-Builder",
+    "logo": "./resources/TechnicallyBusinesscentral - dark.png",
+    "dependencies": [
+        {
+            "id": "2ba7d01b-9774-402a-9c65-30bab2b16059",
+            "name": "Fluent JSON Builder",
+            "publisher": "Brad Fullwood",
+            "version": "1.0.0.0"
+        },
+        {
+            "id": "dd0be2ea-f733-4d65-bb34-a28f4624fb14",
+            "name": "Library Assert",
+            "publisher": "Microsoft",
+            "version": "26.0.0.0"
+        },
+        {
+            "id": "23de40a6-dfe8-4f80-80db-d70f83ce8caf",
+            "name": "Test Runner",
+            "publisher": "Microsoft",
+            "version": "26.0.0.0"
+        }
+    ],
+    "screenshots": [],
+    "platform": "1.0.0.0",
+    "application": "26.0.0.0",
+    "idRanges": [
+        {
+            "from": 88010,
+            "to": 88019
+        }
+    ],
+    "resourceExposurePolicy": {
+        "allowDebugging": true,
+        "allowDownloadingSource": true,
+        "includeSourceInSymbolFile": true
+    },
+    "runtime": "15.0",
+    "features": [
+        "NoImplicitWith"
+    ]
+}
