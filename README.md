@@ -226,6 +226,9 @@ The library automatically converts AL data types to their JSON equivalents:
 - **Text/Code** → JSON String
 - **Integer** → JSON Number
 - **Decimal** → JSON Number
+- **BigInteger** → JSON Number
+- **Duration** → JSON Number (milliseconds)
+- **Enum and Option** → JSON Number (the ordinal, pass `Format(Value)` to write the name)
 - **Boolean** → JSON Boolean
 - **Date** → JSON String (ISO format)
 - **DateTime** → JSON String (ISO format)

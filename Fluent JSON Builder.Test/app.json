@@ -2,7 +2,7 @@
     "id": "3684f8d3-39eb-4dcf-a67a-2915162d6c66",
     "name": "Fluent JSON Builder - Tests",
     "publisher": "Brad Fullwood",
-    "version": "1.0.0.0",
+    "version": "1.1.0.0",
     "brief": "Test suite for Fluent JSON Builder library.",
     "description": "Comprehensive test suite for the Fluent JSON Builder extension. Includes unit tests and integration tests to ensure the fluent interface works correctly for building JSON objects and arrays in AL.",
     "privacyStatement": "",
@@ -15,7 +15,7 @@
             "id": "2ba7d01b-9774-402a-9c65-30bab2b16059",
             "name": "Fluent JSON Builder",
             "publisher": "Brad Fullwood",
-            "version": "1.0.0.0"
+            "version": "1.1.0.0"
         },
         {
             "id": "dd0be2ea-f733-4d65-bb34-a28f4624fb14",

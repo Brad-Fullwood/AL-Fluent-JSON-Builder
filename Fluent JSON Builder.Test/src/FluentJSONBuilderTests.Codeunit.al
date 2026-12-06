@@ -122,6 +122,42 @@ codeunit 88011 "Fluent JSON Builder Tests"
     end;
 
     [Test]
+    procedure TestAddBigIntegerDurationAndEnum()
+    var
+        Expected: JsonObject;
+        BigValue: BigInteger;
+        Elapsed: Duration;
+        Stage: Enum "FJB Test Stage";
+        Choice: Option First,Second,Third;
+        ExpectedText: Text;
+        JsonText: Text;
+    begin
+        // [Scenario] BigInteger and Duration are written as JsonObject.Add writes them, an enum or option as its ordinal
+        // [Given] A value of each type
+        BigValue := 9007199254740993L;
+        Elapsed := 90061000;
+        Stage := Stage::Shipped;
+        Choice := Choice::Third;
+        Expected.Add('big', BigValue);
+        Expected.Add('elapsed', Elapsed);
+        Expected.Add('stage', Stage.AsInteger());
+        Expected.Add('choice', 2);
+        Expected.WriteTo(ExpectedText);
+
+        // [When] The builder adds them
+        this.FluentBuilder.New()
+            .Add('big', BigValue)
+            .Add('elapsed', Elapsed)
+            .Add('stage', Stage)
+            .Add('choice', Choice)
+            .Finish(JsonText, false);
+
+        // [Then] The JSON text is the same
+        this.Assert.AreEqual(ExpectedText, JsonText, 'BigInteger, Duration, enum and option values should match JsonObject.Add');
+        this.RecordTestOutput();
+    end;
+
+    [Test]
     procedure TestAddBoolean()
     var
         JsonResult: JsonObject;
