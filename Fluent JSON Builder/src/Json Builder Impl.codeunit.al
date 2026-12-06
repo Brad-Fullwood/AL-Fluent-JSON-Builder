@@ -71,6 +71,18 @@ codeunit 88001 "JSON Builder Impl"
             Error(this.ElementNotObjectErr);
     end;
 
+    internal procedure AddText(Name: Text; Value: Text)
+    var
+        TextValue: JsonValue;
+    begin
+        if not this.GetCurrentContext().IsObject() then
+            Error(this.ElementNotObjectErr);
+        this.ValidateObjectContext();
+        this.ValidatePropertyName(Name);
+        TextValue.SetValue(Value);
+        this.CurrentJsonData.AsObject().Add(Name, TextValue);
+    end;
+
     internal procedure Add(Value: Variant)
     var
         CurrentContext: JsonToken;
