@@ -100,6 +100,19 @@ codeunit 88000 "Fluent JSON Builder"
         exit(this);
     end;
 
+    /// <summary>
+    /// Adds a property whose value is always written as a JSON string. Add writes a text that parses as a
+    /// JSON object or array as nested JSON, so use AddText for text a user typed or that comes from data.
+    /// </summary>
+    /// <param name="Name">The property name.</param>
+    /// <param name="Value">The text to write as a string.</param>
+    /// <returns>The builder, for chaining.</returns>
+    procedure AddText(Name: Text; Value: Text): Codeunit "Fluent JSON Builder"
+    begin
+        this.JsonBuilderImpl.AddText(Name, Value);
+        exit(this);
+    end;
+
     procedure AddObject(Name: Text): Codeunit "Fluent JSON Builder"
     var
         NewObjectToken: JsonToken;

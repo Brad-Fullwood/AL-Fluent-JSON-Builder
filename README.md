@@ -225,6 +225,7 @@ The library automatically converts AL data types to their JSON equivalents:
 
 - **Text/Code** → JSON String
 - **Integer** → JSON Number
+- **Text through `AddText`** → JSON String, also when the text looks like JSON (`Add` nests a text that parses as a JSON object or array)
 - **Decimal** → JSON Number
 - **BigInteger** → JSON Number
 - **Duration** → JSON Number (milliseconds)

@@ -158,6 +158,32 @@ codeunit 88011 "Fluent JSON Builder Tests"
     end;
 
     [Test]
+    procedure TestAddTextKeepsJsonLookingTextAsString()
+    var
+        JsonResult: JsonObject;
+        ValueToken: JsonToken;
+    begin
+        // [Scenario] AddText writes a text that looks like JSON as a string
+        // [Given] A text a user could type
+        this.FluentBuilder.New()
+            .AddText('note', '[1, 2]')
+            .AddText('other', '{"a": 1}')
+            .AddText('plain', 'hello')
+            .Finish(JsonResult, false);
+
+        // [Then] Each value is a JSON string holding the text unchanged
+        this.Assert.IsTrue(JsonResult.Get('note', ValueToken), 'Note property should be added');
+        this.Assert.IsTrue(ValueToken.IsValue(), 'Note should be a value, not an array');
+        this.Assert.AreEqual('[1, 2]', ValueToken.AsValue().AsText(), 'Note text should be unchanged');
+        this.Assert.IsTrue(JsonResult.Get('other', ValueToken), 'Other property should be added');
+        this.Assert.IsTrue(ValueToken.IsValue(), 'Other should be a value, not an object');
+        this.Assert.AreEqual('{"a": 1}', ValueToken.AsValue().AsText(), 'Other text should be unchanged');
+        this.Assert.IsTrue(JsonResult.Get('plain', ValueToken), 'Plain property should be added');
+        this.Assert.AreEqual('hello', ValueToken.AsValue().AsText(), 'Plain text should be unchanged');
+        this.RecordTestOutput();
+    end;
+
+    [Test]
     procedure TestAddBoolean()
     var
         JsonResult: JsonObject;

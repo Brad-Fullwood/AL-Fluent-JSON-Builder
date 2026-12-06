@@ -2,7 +2,7 @@
     "id": "2ba7d01b-9774-402a-9c65-30bab2b16059",
     "name": "Fluent JSON Builder",
     "publisher": "Brad Fullwood",
-    "version": "1.1.0.0",
+    "version": "1.2.0.0",
     "brief": "Create JSON objects fluently in AL.",
     "description": "Fluent JSON Builder is a simple AL library that enables easy, chainable creation of JSON objects and arrays in AL. It provides a developer-friendly, fluent interface for building up JSON structures programmatically, making it easier to compose complex payloads for APIs and integrations.",
     "privacyStatement": "https://github.com/Brad-Fullwood/AL-Fluent-JSON-Builder/issues",
