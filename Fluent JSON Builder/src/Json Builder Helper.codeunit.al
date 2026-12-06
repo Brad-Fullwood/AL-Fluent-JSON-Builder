@@ -14,6 +14,8 @@ codeunit 88002 "JSON Builder Helper"
         JsonValue: JsonValue;
         TextValue: Text;
         IntValue: Integer;
+        BigIntValue: BigInteger;
+        DurationValue: Duration;
         DecValue: Decimal;
         BoolValue: Boolean;
         DateTimeValue: DateTime;
@@ -50,6 +52,26 @@ codeunit 88002 "JSON Builder Helper"
                 end;
             Value.IsInteger():
                 begin
+                    IntValue := Value;
+                    JsonValue.SetValue(IntValue);
+                    exit(JsonValue.AsToken());
+                end;
+            Value.IsBigInteger():
+                begin
+                    BigIntValue := Value;
+                    JsonValue.SetValue(BigIntValue);
+                    exit(JsonValue.AsToken());
+                end;
+            Value.IsDuration():
+                begin
+                    // Written as the number of milliseconds, the same as JsonObject.Add writes a Duration.
+                    DurationValue := Value;
+                    JsonValue.SetValue(DurationValue);
+                    exit(JsonValue.AsToken());
+                end;
+            Value.IsOption():
+                begin
+                    // An Option or Enum value is written as its ordinal number. Pass Format(Value) to write its name.
                     IntValue := Value;
                     JsonValue.SetValue(IntValue);
                     exit(JsonValue.AsToken());
