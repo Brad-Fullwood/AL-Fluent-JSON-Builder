@@ -15,9 +15,20 @@ A fluent interface library for Microsoft Dynamics 365 Business Central that enab
 
 ## Installation
 
-1. Download the latest release from the [releases page](https://github.com/Brad-Fullwood/AL-Fluent-JSON-Builder/releases)
-2. Install the extension in your Business Central environment
-3. Add the extension as a dependency in your `app.json`:
+There is no published binary on the [Releases page](https://github.com/Brad-Fullwood/AL-Fluent-JSON-Builder/releases) yet. Until one is published, build the main library from source.
+
+### Build the library from source
+
+1. Clone this repository and open the `Fluent JSON Builder/` folder (the project containing [the main app manifest](Fluent%20JSON%20Builder/app.json)) in Visual Studio Code with Microsoft's AL Language extension.
+2. Configure a compatible Business Central development sandbox in your local launch configuration. The current source targets Business Central application version 26.0.0.0 (runtime 15.0).
+3. Run **AL: Download Symbols**, then **Ctrl+Shift+B** to compile and package the main library. See Microsoft's [AL development setup](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-get-started) and [AL keyboard shortcuts](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/devenv-keyboard-shortcuts).
+4. Install the resulting main library `.app` in your intended Business Central environment using your normal extension installation process. Do not install the test project as the library.
+
+The [CI workflow](https://github.com/Brad-Fullwood/AL-Fluent-JSON-Builder/actions/workflows/CICD.yaml) also builds the application; workflow artifacts are temporary, may require GitHub sign-in and are not published releases.
+
+### Add the dependency
+
+For a build from the current main source manifest (version 1.2.0.0), add the following dependency to your app's `app.json`. If installing a different build, use the version from the installed library's actual manifest.
 
 ```json
 {
@@ -26,7 +37,7 @@ A fluent interface library for Microsoft Dynamics 365 Business Central that enab
             "id": "2ba7d01b-9774-402a-9c65-30bab2b16059",
             "name": "Fluent JSON Builder",
             "publisher": "Brad Fullwood",
-            "version": "1.0.0.0"
+            "version": "1.2.0.0"
         }
     ]
 }
